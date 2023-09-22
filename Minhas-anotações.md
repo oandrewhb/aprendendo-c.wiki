@@ -1,1 +1,0 @@
-Essa wiki foi criada para guardar todas as minhas anotações durante o curso de C 🙂👍
