@@ -15,3 +15,19 @@ unsigned long int  | 32                 | 0                     | 4.294.967.295
 float              | 32                 | 3,4E-38               | 3,4E+38
 double             | 64                 | 1,7E308               | 1,7E+308
 long double        | 80                 | 3,4E-4932             | 3,4E+4932
+
+# Booleanos
+A linguagem C por padrão não possui o tipo primitivo `boolean`. Para isso muitas vezes é usado o tipo int, sendo `1` == `true` e `0` == `false`.
+
+Existe também a opção de importar a seguinte biblioteca:
+```c
+#include <stdbool.h>
+```
+
+Dessa forma os tipos booleanos são usados dessa forma:
+```c
+int main() {
+  bool programarEhLegal = true;
+  bool linguagemCEhFacil = false;
+}
+```
